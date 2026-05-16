@@ -7,6 +7,10 @@ import {
   FaInstagram,
   FaTwitter,
 } from "react-icons/fa";
+import bankImg from "../bank.webp";
+import llImg from "../ll.jpg";
+import llv2Img from "../llv2.png";
+import llv3Img from "../llv3.png";
 import "./App.css";
 function App() {
   const [showHeader, setShowHeader] = useState(true);
@@ -143,7 +147,7 @@ useEffect(() => {
       </header>
 
    <section className="hero">
-  <img src={profile} alt="Profile" className="profile-img" />
+  <img src={profile} alt="Headshot of Mahmoud smiling, wearing casual shirt against a neutral background, conveys friendly and professional tone" className="profile-img" />
   <h1>hello, I am Mahmoud !</h1>
   <p> A frontend developer <br />
   specialised in React</p>
@@ -159,7 +163,7 @@ useEffect(() => {
   href="https://github.com/7ouda2/Java-Project-Banking-System"
   target="_blank"
 >
-  <img src="bank.webp" alt="Banking project" />
+  <img src={bankImg} alt="Screenshot of Java banking system user interface showing account list and transaction options, clean data table layout, functional professional design" />
 </a>
     <h3>Java Banking System</h3>
     <p>A Java project for managing bank accounts, deposits, withdrawals, and customer data.</p>
@@ -170,7 +174,7 @@ useEffect(() => {
   href="https://github.com/7ouda2/Little-Lemon-web-page-project"
   target="_blank"
 >
-  <img src="ll.jpg" alt="Restaurant website" />
+  <img src={llImg} alt="Landing page for Little Lemon restaurant showing logo and hero section with menu highlights and call to action, bright welcoming color scheme" />
 </a>
     <h3>Little Lemon Web Page</h3>
     <p>A restaurant landing page project using HTML and CSS with clean layout and styling.</p>
@@ -181,7 +185,7 @@ useEffect(() => {
   href="https://github.com/7ouda2/Little-Lemon-web-page-project-v2"
   target="_blank"
 >
-  <img src="llv2.png" alt="Little Lemon version 2" />
+  <img src={llv2Img} alt="Updated Little Lemon website layout with improved navigation and featured dishes section, modern clean design and warm tones" />
 </a>
     <h3>Little Lemon Web Page V2</h3>
     <p>An improved version of the Little Lemon website with better structure and design.</p>
@@ -192,7 +196,7 @@ useEffect(() => {
   href="https://github.com/7ouda2/little-lemon-js-project"
   target="_blank"
 >
-  <img src="llv3.png" alt="JavaScript project" />
+  <img src={llv3Img} alt="Interactive Little Lemon JavaScript demo showing dynamic menu filtering and user interactions, playful and engaging tone" />
 </a>
     <h3>Little Lemon JS Project</h3>
     <p>A JavaScript project that adds interactivity and logic to the Little Lemon application.</p>
